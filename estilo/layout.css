@@ -1,0 +1,230 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Darío Morales Riega */
+/*  Correo electrónico (uniovi): uo306650@uniovi.es */
+/*  Grupo de laboratorio: L9             */
+/* ***************************************/
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+section:has(picture)>h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+section:has(picture)>picture {
+    order: 1;
+}
+
+/* Especificidad: 003 */
+section:has(picture)>ul {
+    order: 2;
+    list-style: none;
+}
+
+/* Especificidad: 002 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Especificidad: 003 */
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 004 */
+section:has(article + article)>h3 {
+    grid-column: 1 / -1;
+}
+
+/* Especificidad: 001 */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/* Especificidad: 001 */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1em;
+}
+
+/* Especificidad: 002 */
+header>button {
+    display: none;
+}
+
+/* Especificidad: 003 */
+header nav a {
+    padding: 0.25em 0.5em;
+}
+
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    justify-self: end;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em 0.5em 0;
+}
+
+/* Especificidad: 001 */
+search {
+    border: 2px solid var(--color-principal);
+}
+
+/* Especificidad: 004 */
+body>div:has(search)+nav {
+    grid-area: migas;
+}
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+}
+
+/* Especificidad: 001 */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Especificidad: 002 */
+main>div {
+    width: 40em;
+    height: 25em;
+}
+
+/* Especificidad: 001 */
+form {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Especificidad: 002 */
+form>fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Especificidad: 003 */
+form>fieldset>fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Especificidad: 002 */
+form>button {
+    align-self: center;
+}
+
+/*Adaptabilidad: tabletas*/
+@media (max-width: 1024px) {
+
+    /* Especificidad: 003 */
+    section:has(article + article) {
+        grid-template-columns: repeat(2, 1fr); /*ADV: redefinición de la propiedad con valor original repeat(4,1fr) */
+    }
+
+    /* Especificidad: 001,002 */
+    header,
+    div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    header>button {
+        display: block; /*ADV: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: none;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75em;
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 004 */
+    body>div:has(search)+nav {
+        display: none;
+    }
+}
+
+/*Adaptabilidad: móviles*/
+@media (max-width: 768px) {
+
+    /* Especificidad: 003 */
+    section:has(article + article) {
+        grid-template-columns: 1fr; /*ADV: redefinición de la propiedad con valor original repeat(2,1fr) */
+    }
+
+    /* Especificidad: 002 */
+    header>button {
+        margin-bottom: 1em; /*ADV: redefinición de la propiedad con valor original 0.5em */
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        gap: 1em; /*ADV: redefinición de la propiedad con valor original 0.75em */
+    }
+
+    /* Especificidad: 001 */
+    video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 003 */
+    article h2+img {
+        width: 100%;
+        height: auto;
+    }
+
+        /* Especificidad: 002 */
+    main>div {
+        width: 100%; /*ADV: redefinición de la propiedad con valor original 40em */
+    }
+}

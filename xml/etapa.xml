@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa tipo="montaña">
+    <nombre>La Vila Joiosa/Villajoyosa a Alto de Aitana-Costa Blanca</nombre>
+    <numero>9</numero>
+    <longitud unidades="km">187.4</longitud>
+    <fecha>2026-08-30</fecha>
+    <tiempo>PT5H10M40S</tiempo>
+    <velocidad unidades="km/h">36.19</velocidad>
+    <desnivel unidades="m">5166</desnivel>
+
+    <salida>
+        <lugar>La Vila Joiosa/Villajoyosa</lugar>
+        <coordenadas>
+            <longitudCord unidades="grados">-0.2333</longitudCord>
+            <latitud unidades="grados">38.5075</latitud>
+            <altitud unidades="m">98</altitud>
+        </coordenadas>
+    </salida>
+    <meta>
+        <lugar>Alto de Aitana-Costa Blanca</lugar>
+        <coordenadas>
+            <longitudCord unidades="grados">-0.265</longitudCord>
+            <latitud unidades="grados">38.6533</latitud>
+            <altitud unidades="m">1543</altitud>
+        </coordenadas>
+    </meta>
+
+    <referencias>
+        <referencia>https://es.wikipedia.org/wiki/Villajoyosa</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Sierra_de_Aitana</referencia>
+        <referencia>https://www.villajoyosa.com</referencia>
+        <referencia>https://www.lavuelta.es/es/etapa-9</referencia>
+    </referencias>
+
+    <fotografias>
+        <fotografia archivo="../multimedia/salida-la-vuelta-villajoyosa.jpg">Salida en La Vila
+            Joiosa/Villajoyosa</fotografia>
+        <fotografia archivo="../multimedia/alto-de-aitana.jpg">Meta en el Alto de Aitana</fotografia>
+        <fotografia archivo="../multimedia/peloton-etapa9.jpg">Peloton en la etapa</fotografia>
+    </fotografias>
+    <videos>
+        <video archivo="../multimedia/etapa9.mp4">Resumen de la etapa 9</video>
+    </videos>
+    <sonidos>
+        <sonido archivo="../multimedia/etapa9.mp3">Podcast sobre la etapa 9</sonido>
+    </sonidos>
+
+    <hitos>
+        <puerto categoria="segunda">
+            <nombre>Puerto de Tárbena</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.11</longitudCord>
+                <latitud unidades="grados">38.69</latitud>
+                <altitud unidades="m">594</altitud>
+            </coordenadas>
+            <distancia unidades="km">36.7</distancia>
+        </puerto>
+        <puerto categoria="primera">
+            <nombre>Puerto de El Miserat</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.172</longitudCord>
+                <latitud unidades="grados">38.819</latitud>
+                <altitud unidades="m">634</altitud>
+            </coordenadas>
+            <distancia unidades="km">73.9</distancia>
+        </puerto>
+        <puerto categoria="tercera">
+            <nombre>Puerto de Tollos</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.269</longitudCord>
+                <latitud unidades="grados">38.764</latitud>
+                <altitud unidades="m">829</altitud>
+            </coordenadas>
+            <distancia unidades="km">90.7</distancia>
+        </puerto>
+        <puerto categoria="segunda">
+            <nombre>Puerto de Tudons</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.315</longitudCord>
+                <latitud unidades="grados">38.642</latitud>
+                <altitud unidades="m">1027</altitud>
+            </coordenadas>
+            <distancia unidades="km">121.8</distancia>
+        </puerto>
+        <sprint tipo="intermedio">
+            <nombre>Benifallim</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.3985</longitudCord>
+                <latitud unidades="grados">38.6625</latitud>
+                <altitud unidades="m">723</altitud>
+            </coordenadas>
+            <distancia unidades="km">134.6</distancia>
+        </sprint>
+        <puerto categoria="segunda" bonificado="si">
+            <nombre>Puerto de Benifallim</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.415</longitudCord>
+                <latitud unidades="grados">38.648</latitud>
+                <altitud unidades="m">1013</altitud>
+            </coordenadas>
+            <distancia unidades="km">139.9</distancia>
+        </puerto>
+        <puerto categoria="primera">
+            <nombre>Alto de Aitana</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.265</longitudCord>
+                <latitud unidades="grados">38.6533</latitud>
+                <altitud unidades="m">1543</altitud>
+            </coordenadas>
+            <distancia unidades="km">187.4</distancia>
+        </puerto>
+    </hitos>
+
+    <puntos>
+        <punto>
+            <nombre>Finestrat</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.212</longitudCord>
+                <latitud unidades="grados">38.567</latitud>
+                <altitud unidades="m">208</altitud>
+            </coordenadas>
+            <distancia unidades="km">3.1</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.165</longitudCord>
+                <latitud unidades="grados">38.59</latitud>
+                <altitud unidades="m">330</altitud>
+            </coordenadas>
+            <distancia unidades="km">10.5</distancia>
+        </punto>
+        <punto>
+            <nombre>La Nucia</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.123</longitudCord>
+                <latitud unidades="grados">38.614</latitud>
+                <altitud unidades="m">250</altitud>
+            </coordenadas>
+            <distancia unidades="km">18.1</distancia>
+        </punto>
+        <punto>
+            <nombre>Callosa d'en Sarrià</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.122</longitudCord>
+                <latitud unidades="grados">38.651</latitud>
+                <altitud unidades="m">211</altitud>
+            </coordenadas>
+            <distancia unidades="km">24.3</distancia>
+        </punto>
+        <punto>
+            <nombre>Bolulla</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.111</longitudCord>
+                <latitud unidades="grados">38.675</latitud>
+                <altitud unidades="m">300</altitud>
+            </coordenadas>
+            <distancia unidades="km">30.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Coll de Rates</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.088</longitudCord>
+                <latitud unidades="grados">38.726</latitud>
+                <altitud unidades="m">626</altitud>
+            </coordenadas>
+            <distancia unidades="km">44.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Parcent</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.066</longitudCord>
+                <latitud unidades="grados">38.744</latitud>
+                <altitud unidades="m">250</altitud>
+            </coordenadas>
+            <distancia unidades="km">51.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Orba</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.063</longitudCord>
+                <latitud unidades="grados">38.779</latitud>
+                <altitud unidades="m">174</altitud>
+            </coordenadas>
+            <distancia unidades="km">55.5</distancia>
+        </punto>
+        <punto>
+            <nombre>Sagra</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.065</longitudCord>
+                <latitud unidades="grados">38.812</latitud>
+                <altitud unidades="m">110</altitud>
+            </coordenadas>
+            <distancia unidades="km">61.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Pego</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.117</longitudCord>
+                <latitud unidades="grados">38.843</latitud>
+                <altitud unidades="m">72</altitud>
+            </coordenadas>
+            <distancia unidades="km">66.7</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.195</longitudCord>
+                <latitud unidades="grados">38.812</latitud>
+                <altitud unidades="m">600</altitud>
+            </coordenadas>
+            <distancia unidades="km">79.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Alcalà de la Jovada</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.247</longitudCord>
+                <latitud unidades="grados">38.792</latitud>
+                <altitud unidades="m">610</altitud>
+            </coordenadas>
+            <distancia unidades="km">84.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Fageca</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.3</longitudCord>
+                <latitud unidades="grados">38.736</latitud>
+                <altitud unidades="m">700</altitud>
+            </coordenadas>
+            <distancia unidades="km">97.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Gorga</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.358</longitudCord>
+                <latitud unidades="grados">38.745</latitud>
+                <altitud unidades="m">550</altitud>
+            </coordenadas>
+            <distancia unidades="km">106</distancia>
+        </punto>
+        <punto>
+            <nombre>Benasau</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.347</longitudCord>
+                <latitud unidades="grados">38.697</latitud>
+                <altitud unidades="m">640</altitud>
+            </coordenadas>
+            <distancia unidades="km">112.0</distancia>
+        </punto>
+        <punto>
+            <nombre>Alcoleja</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.338</longitudCord>
+                <latitud unidades="grados">38.668</latitud>
+                <altitud unidades="m">800</altitud>
+            </coordenadas>
+            <distancia unidades="km">116.5</distancia>
+        </punto>
+        <punto>
+            <nombre>Penàguila</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.36</longitudCord>
+                <latitud unidades="grados">38.68</latitud>
+                <altitud unidades="m">700</altitud>
+            </coordenadas>
+            <distancia unidades="km">129.0</distancia>
+        </punto>
+        <punto>
+            <nombre>La Torre de les Maçanes</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.412</longitudCord>
+                <latitud unidades="grados">38.638</latitud>
+                <altitud unidades="m">790</altitud>
+            </coordenadas>
+            <distancia unidades="km">144</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.395</longitudCord>
+                <latitud unidades="grados">38.615</latitud>
+                <altitud unidades="m">880</altitud>
+            </coordenadas>
+            <distancia unidades="km">148.5</distancia>
+        </punto>
+        <punto>
+            <nombre>Relleu</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.314</longitudCord>
+                <latitud unidades="grados">38.59</latitud>
+                <altitud unidades="m">468</altitud>
+            </coordenadas>
+            <distancia unidades="km">158.8</distancia>
+        </punto>
+        <punto>
+            <nombre>Sella</nombre>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.27</longitudCord>
+                <latitud unidades="grados">38.609</latitud>
+                <altitud unidades="m">399</altitud>
+            </coordenadas>
+            <distancia unidades="km">169</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.295</longitudCord>
+                <latitud unidades="grados">38.625</latitud>
+                <altitud unidades="m">700</altitud>
+            </coordenadas>
+            <distancia unidades="km">174.0</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.313</longitudCord>
+                <latitud unidades="grados">38.641</latitud>
+                <altitud unidades="m">1020</altitud>
+            </coordenadas>
+            <distancia unidades="km">179.0</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.285</longitudCord>
+                <latitud unidades="grados">38.648</latitud>
+                <altitud unidades="m">1250</altitud>
+            </coordenadas>
+            <distancia unidades="km">183.0</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudCord unidades="grados">-0.272</longitudCord>
+                <latitud unidades="grados">38.651</latitud>
+                <altitud unidades="m">1420</altitud>
+            </coordenadas>
+            <distancia unidades="km">185.5</distancia>
+        </punto>
+    </puntos>
+
+    <clasificacionEtapa>
+        <corredor posicion="1">
+            <nombre>Enric Mas</nombre>
+            <equipo>Movistar Team</equipo>
+            <tiempo>PT5H10M40S</tiempo>
+        </corredor>
+        <corredor posicion="2">
+            <nombre>Oscar Onley</nombre>
+            <equipo>Netcompany Ineos</equipo>
+            <diferencia>PT0S</diferencia>
+        </corredor>
+        <corredor posicion="3">
+            <nombre>Primoz Roglic</nombre>
+            <equipo>Red Bull-Bora-Hansgrohe</equipo>
+            <diferencia>PT12S</diferencia>
+        </corredor>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <corredor posicion="1">
+            <nombre>Enric Mas</nombre>
+            <equipo>Movistar Team</equipo>
+            <tiempo>PT28H34M3S</tiempo>
+        </corredor>
+        <corredor posicion="2">
+            <nombre>Primoz Roglic</nombre>
+            <equipo>Red Bull-Bora-Hansgrohe</equipo>
+            <diferencia>PT1M18S</diferencia>
+        </corredor>
+        <corredor posicion="3">
+            <nombre>Felix Gall</nombre>
+            <equipo>Decathlon CMA CGM</equipo>
+            <diferencia>PT1M39S</diferencia>
+        </corredor>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <equipoClasificado posicion="1">
+            <equipo>Decathlon CMA CGM</equipo>
+            <tiempo>PT85H59M1S</tiempo>
+        </equipoClasificado>
+        <equipoClasificado posicion="2">
+            <equipo>Netcompany Ineos</equipo>
+            <diferencia>PT42M30S</diferencia>
+        </equipoClasificado>
+        <equipoClasificado posicion="3">
+            <equipo>Visma-Lease a Bike</equipo>
+            <diferencia>PT49M34S</diferencia>
+        </equipoClasificado>
+    </clasificacionEquipos>
+</etapa>

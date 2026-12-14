@@ -1,0 +1,148 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Darío Morales Riega" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+
+<body>
+    <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista seleccionado" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa 9 de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el uso del proyecto LaVuelta2026">Ayuda</a>
+        </nav>
+    </header>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Administración de la base de datos de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>|</li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+    <main>
+
+        <h2>Fredrik Dversnes</h2>
+        <section>
+            <h3>Datos personales</h3>
+
+            <ul>
+                <li>Fredrik Dversnes</li>
+                <li>20 de marzo de 1997</li>
+                <li>Noruega</li>
+                <li>UNO-X MOBILITY</li>
+                <li>133</li>
+            </ul>
+
+            <picture>
+                <source srcset="multimedia/fredrik-dversnes-movil.png" media="(max-width: 768px)" width="150"
+                    height="227" />
+                <source srcset="multimedia/fredrik-dversnes-tablet.png" media="(max-width: 1024px)" width="200"
+                    height="303" />
+                <img src="multimedia/fredrik-dversnes.png" alt="Fotografía de Fredrik Dversnes - UNO-X MOBILITY"
+                    width="300" height="455" />
+            </picture>
+        </section>
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>UNO-X MOBILITY (2024-2026)</li>
+                <li>Uno-X Pro Cycling Team (2022-2023)</li>
+                <li>Team Coop (2020-2021)</li>
+                <li>Sandnes Sykkelklubb (2018-2019)</li>
+            </ol>
+        </section>
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <caption>Resultados de Fredrik Dversnes en la temporada 2025</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" id="dato">Dato</th>
+                        <th scope="col" id="resultado">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" id="victorias">Victorias de etapa</th>
+                        <td headers="resultado victorias">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="podios">Podios en general</th>
+                        <td headers="resultado podios">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="top10">Top 10 en general</th>
+                        <td headers="resultado top10">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="ruta">Puesto Campeonato Noruega ruta</th>
+                        <td headers="resultado ruta">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="cri">Puesto Campeonato Noruega CRI</th>
+                        <td headers="resultado cri">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="equipos">Equipos en su carrera</th>
+                        <td headers="resultado equipos">4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/UXM/uno-x-mobility">UNO-X MOBILITY</a> en la Vuelta
+                Ciclista a España 2026.</p>
+            <video controls poster="multimedia/uno-x-mobility-poster.png" width="640" height="360">
+                <source src="multimedia/uno-x-mobility.webm" type="video/webm" />
+                <source src="multimedia/uno-x-mobility.mp4" type="video/mp4" />
+            </video>
+            <audio controls>
+                <source src="multimedia/uno-x-mobility.mp3" type="audio/mpeg" />
+                <source src="multimedia/uno-x-mobility.wav" type="audio/wav" />
+            </audio>
+        </section>
+    </main>
+    <footer>
+        <p>Darío Morales Riega</p>
+        <address>
+            <a href="mailto:UO306650@uniovi.es">UO306650@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+
+</html>

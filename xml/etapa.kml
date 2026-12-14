@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Salida: La Vila Joiosa/Villajoyosa</name>
+      <description>Km 0 - Altitud 98 m</description>
+      <Point>
+        <coordinates>-0.2333,38.5075,98</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Tárbena</name>
+      <description>Km 36.7 - Altitud 594 m</description>
+      <Point>
+        <coordinates>-0.11,38.69,594</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de El Miserat</name>
+      <description>Km 73.9 - Altitud 634 m</description>
+      <Point>
+        <coordinates>-0.172,38.819,634</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Tollos</name>
+      <description>Km 90.7 - Altitud 829 m</description>
+      <Point>
+        <coordinates>-0.269,38.764,829</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Tudons</name>
+      <description>Km 121.8 - Altitud 1027 m</description>
+      <Point>
+        <coordinates>-0.315,38.642,1027</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Benifallim</name>
+      <description>Km 134.6 - Altitud 723 m</description>
+      <Point>
+        <coordinates>-0.3985,38.6625,723</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Benifallim</name>
+      <description>Km 139.9 - Altitud 1013 m</description>
+      <Point>
+        <coordinates>-0.415,38.648,1013</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alto de Aitana</name>
+      <description>Km 187.4 - Altitud 1543 m</description>
+      <Point>
+        <coordinates>-0.265,38.6533,1543</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Finestrat</name>
+      <description>Km 3.1 - Altitud 208 m</description>
+      <Point>
+        <coordinates>-0.212,38.567,208</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Km 10.5</name>
+      <description>Km 10.5 - Altitud 330 m</description>
+      <Point>
+        <coordinates>-0.165,38.59,330</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Nucia</name>
+      <description>Km 18.1 - Altitud 250 m</description>
+      <Point>
+        <coordinates>-0.123,38.614,250</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Callosa d'en Sarrià</name>
+      <description>Km 24.3 - Altitud 211 m</description>
+      <Point>
+        <coordinates>-0.122,38.651,211</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bolulla</name>
+      <description>Km 30.0 - Altitud 300 m</description>
+      <Point>
+        <coordinates>-0.111,38.675,300</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coll de Rates</name>
+      <description>Km 44.0 - Altitud 626 m</description>
+      <Point>
+        <coordinates>-0.088,38.726,626</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Parcent</name>
+      <description>Km 51.0 - Altitud 250 m</description>
+      <Point>
+        <coordinates>-0.066,38.744,250</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Orba</name>
+      <description>Km 55.5 - Altitud 174 m</description>
+      <Point>
+        <coordinates>-0.063,38.779,174</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sagra</name>
+      <description>Km 61.0 - Altitud 110 m</description>
+      <Point>
+        <coordinates>-0.065,38.812,110</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pego</name>
+      <description>Km 66.7 - Altitud 72 m</description>
+      <Point>
+        <coordinates>-0.117,38.843,72</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Km 79.0</name>
+      <description>Km 79.0 - Altitud 600 m</description>
+      <Point>
+        <coordinates>-0.195,38.812,600</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcalà de la Jovada</name>
+      <description>Km 84.0 - Altitud 610 m</description>
+      <Point>
+        <coordinates>-0.247,38.792,610</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fageca</name>
+      <description>Km 97.0 - Altitud 700 m</description>
+      <Point>
+        <coordinates>-0.3,38.736,700</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Gorga</name>
+      <description>Km 106.0 - Altitud 550 m</description>
+      <Point>
+        <coordinates>-0.358,38.745,550</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Benasau</name>
+      <description>Km 112.0 - Altitud 640 m</description>
+      <Point>
+        <coordinates>-0.347,38.697,640</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcoleja</name>
+      <description>Km 116.5 - Altitud 800 m</description>
+      <Point>
+        <coordinates>-0.338,38.668,800</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Penàguila</name>
+      <description>Km 129.0 - Altitud 700 m</description>
+      <Point>
+        <coordinates>-0.36,38.68,700</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Torre de les Maçanes</name>
+      <description>Km 144.0 - Altitud 790 m</description>
+      <Point>
+        <coordinates>-0.412,38.638,790</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Km 148.5</name>
+      <description>Km 148.5 - Altitud 880 m</description>
+      <Point>
+        <coordinates>-0.395,38.615,880</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Relleu</name>
+      <description>Km 158.8 - Altitud 468 m</description>
+      <Point>
+        <coordinates>-0.314,38.59,468</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sella</name>
+      <description>Km 169.0 - Altitud 399 m</description>
+      <Point>
+        <coordinates>-0.27,38.609,399</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Km 174.0</name>
+      <description>Km 174.0 - Altitud 700 m</description>
+      <Point>
+        <coordinates>-0.295,38.625,700</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Km 179.0</name>
+      <description>Km 179.0 - Altitud 1020 m</description>
+      <Point>
+        <coordinates>-0.313,38.641,1020</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Km 183.0</name>
+      <description>Km 183.0 - Altitud 1250 m</description>
+      <Point>
+        <coordinates>-0.285,38.648,1250</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Km 185.5</name>
+      <description>Km 185.5 - Altitud 1420 m</description>
+      <Point>
+        <coordinates>-0.272,38.651,1420</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Alto de Aitana-Costa Blanca</name>
+      <description>Km 187.4 - Altitud 1543 m</description>
+      <Point>
+        <coordinates>-0.265,38.6533,1543</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>La Vila Joiosa/Villajoyosa a Alto de Aitana-Costa Blanca</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <coordinates>-0.2333,38.5075,98
+-0.212,38.567,208
+-0.165,38.59,330
+-0.123,38.614,250
+-0.122,38.651,211
+-0.111,38.675,300
+-0.11,38.69,594
+-0.088,38.726,626
+-0.066,38.744,250
+-0.063,38.779,174
+-0.065,38.812,110
+-0.117,38.843,72
+-0.172,38.819,634
+-0.195,38.812,600
+-0.247,38.792,610
+-0.269,38.764,829
+-0.3,38.736,700
+-0.358,38.745,550
+-0.347,38.697,640
+-0.338,38.668,800
+-0.315,38.642,1027
+-0.36,38.68,700
+-0.3985,38.6625,723
+-0.415,38.648,1013
+-0.412,38.638,790
+-0.395,38.615,880
+-0.314,38.59,468
+-0.27,38.609,399
+-0.295,38.625,700
+-0.313,38.641,1020
+-0.285,38.648,1250
+-0.272,38.651,1420
+-0.265,38.6533,1543
+-0.265,38.6533,1543
+</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

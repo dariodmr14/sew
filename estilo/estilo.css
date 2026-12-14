@@ -1,0 +1,114 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Darío Morales Riega */
+/*  Correo electrónico (uniovi): uo306650@uniovi.es */
+/*  Grupo de laboratorio: L9             */
+/* ***************************************/
+
+/* Gama cromática
+   Color principal (#5A2328) rojo oscuro
+      - Contraste de 8.2:1 con color secundario (AAA)
+      - Contraste de 12.31:1 con color blanco (AAA)
+      - Contraste de 1.7:1 con color negro (NO CONTRASTA, se descarta)
+   Color secundario (#D7D1D7) rosa claro
+      - Contraste de 8.2:1 con color principal (AAA)
+      - Contraste de 13.99:1 con color negro (AAA)
+      - Contraste de 1.5:1 con color blanco (NO CONTRASTA, se descarta)
+   Color blanco (#FFFFFF)
+   Color negro (#000000)
+*/
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #5A2328;
+    --color-secundario: #D7D1D7;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 001 */
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 001,001 */
+header,
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Especificidad: 002,002 */
+header a,
+footer a {
+    color: var(--color-blanco); /*ADV: color de fondo heredado de header y footer --color-principal */
+    
+    text-decoration: none;
+}
+
+/* Especificidad: 001,001,001,001,001,001 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-principal); /*ADV: color de fondo heredado de body --color-blanco */
+    
+}
+
+/* Especificidad: 001 */
+th {
+    background-color: var(--color-secundario);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 013 */
+header nav a[aria-current="page"] {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
+/* Especificidad: 004 */
+div:has(search)+nav>ol {
+    list-style: none;
+    font-size: 0.8em;
+}
+
+/* Especificidad: 005 */
+div:has(search)+nav>ol>li {
+    display: inline;
+}
+
+/* Especificidad: 015 */
+div:has(search)+nav>ol>li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:first-child {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:nth-child(3) {
+    font-size: 1.5em;
+}
+
+/* Especificidad: 014 */
+section:has(picture) > ul > li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    border: none;
+}

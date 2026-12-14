@@ -1,0 +1,176 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Darío Morales Riega" />
+    <meta name="description" content="Documento juegos del proyecto LaVuelta2026" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <script src="js/formulario.js" defer></script>
+</head>
+
+<body>
+    <!-- contenido de juegos.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista seleccionado">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa 9 de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa" aria-current="page">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el uso del proyecto LaVuelta2026">Ayuda</a>
+        </nav>
+    </header>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Administración de la base de datos de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>|</li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Juegos</h2>
+        <h3>¿Conoces la etapa?</h3>
+        <p>Pon a prueba lo que sabes sobre la etapa 9 de La Vuelta 2026. El juego tiene 10 preguntas sobre la etapa.
+            Puedes mirar la página Etapa y el libro de ruta de La Vuelta para buscar las respuestas.</p>
+        <form>
+            <fieldset>
+                <legend>Etapa 9 La Vila Joiosa / Villajoyosa &gt; Alto de Aitana. Costa Blanca</legend>
+
+                <label for="netapa">Número de la etapa:</label>
+                <input id="netapa" name="numero-etapa" type="number" min="1" max="21" required />
+
+                <label for="fecha">Fecha de la etapa:</label>
+                <input id="fecha" name="fecha" type="date" min="2026-08-22" max="2026-09-13" required />
+
+                <label for="lugarSalida">Lugar de salida de la etapa:</label>
+                <select id="lugarSalida" name="salida" required>
+                    <option value="">Seleccione una opción</option>
+                    <option>Monaco</option>
+                    <option>Gruissan - Aude</option>
+                    <option>Andorra la Vella</option>
+                    <option>Falset. Costa Daurada</option>
+                    <option>Alcossebre</option>
+                    <option>Vall d'Alba</option>
+                    <option>Puçol</option>
+                    <option>La Vila Joiosa/Villajoyosa</option>
+                    <option>Alcaraz</option>
+                    <option>Cartagena</option>
+                    <option>Vera</option>
+                    <option>Almuñécar</option>
+                    <option>Jaén</option>
+                    <option>Palma del Río</option>
+                    <option>Cortegana</option>
+                    <option>Dos Hermanas</option>
+                    <option>El Puerto de Santa María</option>
+                    <option>Vélez-Málaga</option>
+                    <option>La Calahorra</option>
+                    <option>Carrefour Granada</option>
+                </select>
+
+                <label for="lugarMeta">Lugar de llegada de la etapa:</label>
+                <select id="lugarMeta" name="llegada" required>
+                    <option value="">Seleccione una opción</option>
+                    <option>Monaco</option>
+                    <option>Manosque</option>
+                    <option>Font Romeu</option>
+                    <option>Andorra la Vella</option>
+                    <option>Roquetes. Terres de l'Ebre</option>
+                    <option>Castelló</option>
+                    <option>Aramón Valdelinares</option>
+                    <option>Xeraco</option>
+                    <option>Alto de Aitana. Costa Blanca</option>
+                    <option>Elche de la Sierra</option>
+                    <option>Lorca</option>
+                    <option>Calar Alto</option>
+                    <option>Loja</option>
+                    <option>Sierra de la Pandera</option>
+                    <option>Córdoba</option>
+                    <option>La Rábida. Palos de la Frontera</option>
+                    <option>Sevilla</option>
+                    <option>Jerez de la Frontera</option>
+                    <option>Peñas Blancas. Estepona</option>
+                    <option>Collado del Alguacil</option>
+                    <option>Granada</option>
+                </select>
+
+                <fieldset>
+                    <legend>Tipo de etapa:</legend>
+                                        <input id="llana" type="checkbox" name="tipo" value="llana" />
+                    <label for="llana">Llana</label>
+                    <input id="mediaMontana" type="checkbox" name="tipo" value="mediaMontana" />
+                    <label for="mediaMontana">Media montaña</label>
+                    <input id="montana" type="checkbox" name="tipo" value="montana" />
+                    <label for="montana">Montaña</label>
+                    <input id="cri" type="checkbox" name="tipo" value="cri" />
+                    <label for="cri">Contrarreloj individual</label>
+                    <input id="cre" type="checkbox" name="tipo" value="cre" />
+                    <label for="cre">Contrarreloj por equipos</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Hitos de la etapa:</legend>
+                                        <input id="puerto" type="checkbox" name="hitos" value="puerto" />
+                    <label for="puerto">Puerto de montaña</label>
+                    <input id="puertoEspecial" type="checkbox" name="hitos" value="puertoEspecial" />
+                    <label for="puertoEspecial">Puerto categoría especial</label>
+                    <input id="sprintIntermedio" type="checkbox" name="hitos" value="sprintIntermedio" />
+                    <label for="sprintIntermedio">Sprint intermedio</label>
+                    <input id="sprintBonificado" type="checkbox" name="hitos" value="sprintBonificado" />
+                    <label for="sprintBonificado">Sprint bonificado</label>
+                    <input id="sinHitos" type="checkbox" name="hitos" value="sinHitos" />
+                    <label for="sinHitos">Sin hitos</label>
+                </fieldset>
+
+                <label for="dureza">Dureza de la etapa (1 = muy fácil, 10 = muy dura):</label>
+                <input id="dureza" name="dureza" type="range" min="1" max="10" step="1" value="5" />
+
+                <label for="longitud">Longitud de la etapa (km):</label>
+                <input id="longitud" name="longitud" type="number" min="0" step="0.1" required />
+
+                <label for="desnivel">Desnivel acumulado de la etapa (m):</label>
+                <input id="desnivel" name="desnivel" type="number" min="0" step="1" required />
+
+                <label for="descripcion">Describe la etapa:</label>
+                <textarea id="descripcion" name="descripcion" rows="4" cols="50"></textarea>
+
+                <label for="nombre">Nombre del participante:</label>
+                <input id="nombre" name="nombre" type="text" required />
+            </fieldset>
+            <button type="submit">Enviar respuestas</button>
+        </form>
+    </main>
+    <footer>
+        <p>Darío Morales Riega</p>
+        <address>
+            <a href="mailto:UO306650@uniovi.es">UO306650@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+
+</html>
