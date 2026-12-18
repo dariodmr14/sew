@@ -25,7 +25,6 @@
             <altitud unidades="m">1543</altitud>
         </coordenadas>
     </meta>
-
     <referencias>
         <referencia>https://es.wikipedia.org/wiki/Villajoyosa</referencia>
         <referencia>https://es.wikipedia.org/wiki/Sierra_de_Aitana</referencia>
@@ -148,6 +147,7 @@
             </coordenadas>
             <distancia unidades="km">24.3</distancia>
         </punto>
+
         <punto>
             <nombre>Bolulla</nombre>
             <coordenadas>
@@ -164,7 +164,7 @@
                 <latitud unidades="grados">38.726</latitud>
                 <altitud unidades="m">626</altitud>
             </coordenadas>
-            <distancia unidades="km">44.0</distancia>
+            <distancia  unidades="km">44.0</distancia>
         </punto>
         <punto>
             <nombre>Parcent</nombre>
@@ -197,7 +197,7 @@
             <nombre>Pego</nombre>
             <coordenadas>
                 <longitudCord unidades="grados">-0.117</longitudCord>
-                <latitud unidades="grados">38.843</latitud>
+                <latitud unidades= "grados">38.843</latitud>
                 <altitud unidades="m">72</altitud>
             </coordenadas>
             <distancia unidades="km">66.7</distancia>
@@ -215,7 +215,7 @@
             <coordenadas>
                 <longitudCord unidades="grados">-0.247</longitudCord>
                 <latitud unidades="grados">38.792</latitud>
-                <altitud unidades="m">610</altitud>
+                <altitud unidades= "m">610</altitud>
             </coordenadas>
             <distancia unidades="km">84.0</distancia>
         </punto>
@@ -235,7 +235,7 @@
                 <latitud unidades="grados">38.745</latitud>
                 <altitud unidades="m">550</altitud>
             </coordenadas>
-            <distancia unidades="km">106</distancia>
+            <distancia unidades= "km">106</distancia>
         </punto>
         <punto>
             <nombre>Benasau</nombre>
@@ -258,7 +258,7 @@
         <punto>
             <nombre>Penàguila</nombre>
             <coordenadas>
-                <longitudCord unidades="grados">-0.36</longitudCord>
+                <longitudCord  unidades="grados">-0.36</longitudCord>
                 <latitud unidades="grados">38.68</latitud>
                 <altitud unidades="m">700</altitud>
             </coordenadas>
@@ -344,7 +344,7 @@
             <equipo>Netcompany Ineos</equipo>
             <diferencia>PT0S</diferencia>
         </corredor>
-        <corredor posicion="3">
+         <corredor posicion="3">
             <nombre>Primoz Roglic</nombre>
             <equipo>Red Bull-Bora-Hansgrohe</equipo>
             <diferencia>PT12S</diferencia>
@@ -368,7 +368,6 @@
             <diferencia>PT1M39S</diferencia>
         </corredor>
     </clasificacionGeneral>
-
     <clasificacionEquipos>
         <equipoClasificado posicion="1">
             <equipo>Decathlon CMA CGM</equipo>

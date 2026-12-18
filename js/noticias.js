@@ -3,7 +3,6 @@ class Noticias {
         this.busqueda = busqueda;
         this.url = "https://api.thenewsapi.com/v1/news/all?language=es,en&api_token=C5Zuqh6q81FM2yCxv06yM0a89zuQS9nSM8Qah4vS&search=";
     }
-
     async buscar() {
         const respuesta = await fetch(this.url + encodeURIComponent(this.busqueda));
         const datos = await respuesta.json();

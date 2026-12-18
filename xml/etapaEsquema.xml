@@ -35,17 +35,17 @@
         <referencia>https://www.lavuelta.es/es/etapa-9</referencia>
     </referencias>
 
-    <fotografias>
-        <fotografia archivo="../multimedia/salida-la-vuelta-villajoyosa.jpg">Salida en La Vila
+        <fotografias>
+        <fotografia archivo="multimedia/salida-la-vuelta-villajoyosa.jpg">Salida en La Vila
             Joiosa/Villajoyosa</fotografia>
-        <fotografia archivo="../multimedia/alto-de-aitana.jpg">Meta en el Alto de Aitana</fotografia>
-        <fotografia archivo="../multimedia/peloton-etapa9.jpg">Peloton en la etapa</fotografia>
+        <fotografia archivo="multimedia/alto-de-aitana.jpg">Meta en el Alto de Aitana</fotografia>
+        <fotografia archivo="multimedia/peloton-etapa9.jpg">Peloton en la etapa</fotografia>
     </fotografias>
     <videos>
-        <video archivo="../multimedia/etapa9.mp4">Resumen de la etapa 9</video>
+        <video archivo="multimedia/etapa9.mp4">Resumen de la etapa 9</video>
     </videos>
     <sonidos>
-        <sonido archivo="../multimedia/etapa9.mp3">Podcast sobre la etapa 9</sonido>
+        <sonido archivo="multimedia/etapa9.mp3">Podcast sobre la etapa 9</sonido>
     </sonidos>
 
     <hitos>

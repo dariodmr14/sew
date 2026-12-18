@@ -60,8 +60,8 @@ class GestorBaseDatos
         /* Lee y valida el contenido de un archivo .sql ubicado en la carpeta scripts-SQL */
     private function leerScriptSQL(string $nombreScript): string
     {
-        $ruta = __DIR__ . "scripts-SQL/" . $nombreScript;
-
+        $ruta = __DIR__ . "/scripts-SQL/" . $nombreScript;
+    
         if (!file_exists($ruta)) {
             throw new Exception("No se encuentra el archivo '$ruta'.");
         }
@@ -102,10 +102,7 @@ class GestorBaseDatos
         $conexion = null;
         try {
             $conexion = $this->conectarServidor();
-            $conexion->multi_query($this->leerScriptSQL("borrarBD-Lavuelta2026.sql"));
-            while ($conexion->more_results()) {
-                $conexion->next_result();
-            }
+            $conexion->query($this->leerScriptSQL("borrarBD-Lavuelta2026.sql"));
             return "Base de datos borrada correctamente.";
         } catch (Exception $e) {
             return "Error al borrar la base de datos: " . $e->getMessage();
@@ -157,9 +154,6 @@ class GestorBaseDatos
             fgetcsv($archivo, 0, ";");
             $numEtapas = 0;
             while (($linea = fgetcsv($archivo, 0, ";")) !== false) {
-                if (count($linea) < 5) {
-                    continue;
-                }
                 $etapa = (int) $linea[0];
                 $fecha = $linea[1];
                 $salida = $linea[2];
@@ -286,9 +280,6 @@ class GestorBaseDatos
 
                 fgetcsv($archivo, 0, ";");
                 while (($linea = fgetcsv($archivo, 0, ";")) !== false) {
-                    if (count($linea) < 8) {
-                        continue;
-                    }
                     $corredores[] = new Corredor($linea[0], $linea[1], $linea[2], $linea[3],
                         $linea[4], $linea[5], $linea[6], $linea[7]);
                 }

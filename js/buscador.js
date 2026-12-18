@@ -18,13 +18,11 @@ class Buscador {
         const texto = this.entrada.value;
 
         if (texto !== "") {
-            const regexp = new RegExp(texto, "gi");
             const nodos = document.createTreeWalker(document.querySelector("body"), NodeFilter.SHOW_TEXT);
             let node = nodos.nextNode();
 
             while (node) {
-                // Con el modificador g, test() recuerda la última posición; se reinicia para cada nodo
-                regexp.lastIndex = 0;
+                const regexp = new RegExp(texto, "gi");
                 if (regexp.test(node.textContent)) {
                     resultados.push(node);
                 }
@@ -32,8 +30,15 @@ class Buscador {
             }
 
             resultados.forEach(node => {
-                var new_text = node.textContent.replaceAll(regexp, '<mark>$&</mark>');
-                node.parentElement.innerHTML = new_text;
+                const partes = node.textContent.split(new RegExp(`(${texto})`, "gi"));
+                node.replaceWith(...partes.map((parte, indice) => {
+                    if (indice % 2 === 0) {
+                        return document.createTextNode(parte);
+                    }
+                    const marca = document.createElement("mark");
+                    marca.textContent = parte;
+                    return marca;
+                }));
             });
         }
     }

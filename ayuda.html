@@ -1,9 +1,8 @@
 <!DOCTYPE HTML>
 
 <html lang="es">
-
+ 
 <head>
-    <!-- Datos que describen el documento -->
     <meta charset="UTF-8" />
     <title>LaVuelta2026:Ayuda</title>
 
@@ -12,7 +11,6 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!--Enlace a las hojas de estilo-->
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico" />
@@ -22,7 +20,7 @@
 </head>
 
 <body>
-    <!-- contenido de ayuda.html  -->
+    <!--   -->
     <header>
         <h1><a href="index.html">LaVuelta2026</a></h1>
         <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
@@ -37,17 +35,17 @@
             <a href="ayuda.html" title="Ayuda sobre el uso del proyecto LaVuelta2026" aria-current="page">Ayuda</a>
         </nav>
     </header>
-    <!-- Herramientas -->
+    <!--Herramientas-->
     <div>
         <search aria-label="Buscador">
             <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
-            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+            <input type="search"  id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
         </search>
         <a href="php/admin.php" title="Administración de la base de datos de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
     </div>
     <nav aria-label="migas">
         <ol>
-            <li><a href="index.html">Inicio</a></li>
+            <li><a  href="index.html">Inicio</a></li>
             <li>|</li>
             <li>Ayuda</li>
         </ol>
@@ -56,34 +54,32 @@
         <h2>Ayuda</h2>
         <section>
             <h3>Inicio</h3>
-            <p>Página principal del proyecto LaVuelta2026. Muestra un carrusel con fotografías de La Vuelta obtenidas 
+            <p>Página principal del proyecto LaVuelta2026. Sale un carrusel con fotografías de La Vuelta 
                 de Flickr, que cambian cada 3 segundos, y debajo las últimas noticias sobre La Vuelta y el equipo 
-                UNO-X MOBILITY con un enlace a cada noticia. Desde cualquier página puedes volver a ella con el menú 
-                de navegación de la cabecera.</p>
+                UNO-X MOBILITY con un enlace a cada noticia. Desde cualquier página puedes volver a ella con el menú.</p>
         </section>
         <section>
             <h3>Ciclista</h3>
-            <p>Información sobre el ciclista Fredrik Dversnes: datos personales con su fotografía, que se adapta 
-                al tamaño de la pantalla, equipos en los que ha competido, resultados de la temporada 2025 y una 
+            <p>Información sobre el ciclista Fredrik Dversnes: datos personales con su fotografía, equipos en los que ha competido, 
+                resultados de la temporada 2025 y una 
                 sección multimedia con el vídeo de presentación y un audio sobre su equipo, UNO-X MOBILITY.</p>
         </section>
         <section>
             <h3>Equipo</h3>
             <p>Información sobre el equipo UNO-X MOBILITY: nombre, código UCI, país, director, categoría y enlace 
-                a su ficha en la web oficial de La Vuelta. La alineación de los ocho corredores en La Vuelta 2026 se 
-                carga desde un fichero JSON y se muestra ordenada por dorsal, con una tarjeta para cada corredor.</p>
+                a su ficha en la web oficial. La alineación de los ocho corredores en La Vuelta 2026, con una tarjeta para cada corredor.</p>
         </section>
         <section>
             <h3>Etapa</h3>
-            <p>Selecciona el archivo XML de la etapa para cargar su información: datos generales y referencias, 
+            <p>Selecciona el archivo XML de la etapa (etapaEsquema.xml) para cargar su información: datos generales, 
                 clasificaciones de la etapa, general y por equipos, fotografías, vídeo y audio, el gráfico de 
-                altimetría y un mapa dinámico con el recorrido y el punto de salida.</p>
+                altimetría y un mapa dinámico con el recorrido y el punto de salida.
+            </p>
         </section>
         <section>
             <h3>Meteorología</h3>
-            <p>Información sobre La Vila Joiosa/Villajoyosa, la ciudad de salida de la etapa 9: país, gentilicio, 
-                población y coordenadas de su centro. Además muestra el tiempo actual en la salida (temperatura, sensación térmica, humedad, presión, viento y 
-                horas de salida y puesta del sol) obtenido de OpenWeatherMap.</p>
+            <p>Información sobre La Vila Joiosa/Villajoyosa, la salida de la etapa 9: país, gentilicio, 
+                población y coordenadas de su centro. Además muestra el tiempo actual en la salida obtenido de OpenWeatherMap.</p>
         </section>
         <section>
             <h3>Clasificaciones</h3>
@@ -93,24 +89,25 @@
         </section>
         <section>
             <h3>Juegos</h3>
-            <p>Juego de preguntas sobre la etapa 9. Al pulsar el botón de enviar se comprueban las respuestas y 
-                aparece debajo del formulario un mensaje con tu nombre, los puntos obtenidos, la dureza que has 
+            <p>Juego de preguntas sobre la etapa. Al enviar se comprueban las respuestas y 
+                aparece debajo del formulario un mensaje 
+                con tu nombre, los puntos obtenidos, la dureza que has 
                 asignado a la etapa y tu descripción.</p>
         </section>
         <section>
             <h3>Ayuda</h3>
-            <p>Ayuda de la web de LaVuelta. Contiene varios párrafos descriptivos de lo que contiene cada una de las
-                pestañas en nuestra web para facilitar la consulta de estas. Debajo de la cabecera de todas las páginas 
-                hay un buscador: escribe un texto y pulsa la lupa o la tecla Intro para resaltar en amarillo todas las 
-                veces que aparece en la página. En tabletas y móviles el menú de navegación se oculta y se abre y 
-                cierra con el botón ☰ de la cabecera.</p>
+            <p>Ayuda de la web de LaVuelta. Dice lo que contiene cada pestaña de la web para facilitar la búsqueda. 
+                Debajo de la cabecera de todas las páginas 
+                hay un buscador que al buscar resalta en amarillo lo encontrado.
+                En tablets y móviles hay un boton para acceder al menú.</p>
         </section>
         <section>
             <h3>Admin</h3>
-            <p>Zona privada de administración, a la que se accede con el enlace Admin situado junto al buscador. 
-                Después de iniciar sesión permite crear, borrar y reinicializar la base de datos, cargar las etapas, 
-                los equipos con sus corredores y los abandonos, y obtener las clasificaciones de las etapas hasta 
-                la etapa indicada.</p>
+            
+            <p>Zona privada de administración, a la que se accede con el enlace Admin situado al lado del buscador. 
+                Al iniciar sesión deja crear, borrar y reinicializar la base de datos, cargar las etapas, 
+                los equipos con sus ciclistas y los abandonos, y obtener las clasificaciones de las etapas hasta 
+                la etapa que se quiera.</p>
         </section>
     </main>
     <footer>

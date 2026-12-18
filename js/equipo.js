@@ -7,42 +7,37 @@ class Ciclista {
         this.nacionalidad = nacionalidad;
         this.codigoNacionalidad = codigoNacionalidad;
     }
-
     getNombreCompleto() {
         return this.nombre + " – " + this.apellidos;
     }
-
     getDorsal() {
         return this.dorsal;
     }
-
     getInformacionAdicional() {
         return this.fechaNacimiento + ", " + this.nacionalidad;
     }
 }
 
-class Equipo {
+class Equipo { 
+
     constructor(nombre, codigoUCI, pais) {
         this.nombre = nombre;
         this.codigoUCI = codigoUCI;
         this.pais = pais;
         this.alineacion = [];
     }
-
     rellenarAtributos(director, categoria, paginaWeb) {
         this.director = director;
         this.categoria = categoria;
         this.paginaWeb = paginaWeb;
     }
 
-    datosBasicos() {
+     datosBasicos() {
         return this.nombre + " - " + this.codigoUCI;
     }
-
     getPais() {
         return this.pais;
     }
-
     getInformacionSecundaria() {
         return "<ul><li>Director: " + this.director + "</li>" +
             "<li>Categoría: " + this.categoria + "</li></ul>";
@@ -51,8 +46,10 @@ class Equipo {
     getPaginaWeb() {
         const parrafo = document.createElement("p");
         const enlace = document.createElement("a");
+
         enlace.href = this.paginaWeb;
         enlace.textContent = "Ficha del equipo en la web oficial de La Vuelta";
+
         parrafo.appendChild(enlace);
         document.querySelector("main section").appendChild(parrafo);
     }
@@ -60,7 +57,7 @@ class Equipo {
     async leerEquipo() {
         const respuesta = await fetch("js/recursos/lavuelta.json");
         const datos = await respuesta.json();
-        // Solo interesa el equipo cuyo código UCI coincide con el de este objeto
+
         const datosEquipo = datos.equipos.find(equipo => equipo.codigo_uci === this.codigoUCI);
         this.alinearCiclistas(datosEquipo);
         this.mostrarAlineacion();
@@ -103,16 +100,15 @@ class Equipo {
         });
     }
 }
-
 const equipo = new Equipo("Uno-X Mobility", "UXM", "Noruega");
 equipo.rellenarAtributos("Gino Van Oudenhove", "UCI WorldTeam", "https://www.lavuelta.es/es/equipo/UXM/uno-x-mobility");
-
 const seccion = document.createElement("section");
 const titulo = document.createElement("h3");
 titulo.textContent = equipo.datosBasicos() + " (" + equipo.getPais() + ")";
 seccion.appendChild(titulo);
 seccion.insertAdjacentHTML("beforeend", equipo.getInformacionSecundaria());
 document.querySelector("main > h2").insertAdjacentElement("afterend", seccion);
+
 
 equipo.getPaginaWeb();
 equipo.leerEquipo();

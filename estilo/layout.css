@@ -98,7 +98,9 @@ div:has(search) {
 
 /* Especificidad: 001 */
 search {
-    border: 2px solid var(--color-principal);
+    border-width: 2px;
+    border-style: solid;
+    border-color: var(--color-principal);
 }
 
 /* Especificidad: 004 */
@@ -183,7 +185,7 @@ form>button {
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 0.75em;
+        gap: 1em;
         margin-bottom: 0.5em;
     }
 
@@ -206,11 +208,6 @@ form>button {
         margin-bottom: 1em; /*ADV: redefinición de la propiedad con valor original 0.5em */
     }
 
-    /* Especificidad: 011 */
-    nav.abierto {
-        gap: 1em; /*ADV: redefinición de la propiedad con valor original 0.75em */
-    }
-
     /* Especificidad: 001 */
     video {
         max-width: 100%;
@@ -223,7 +220,28 @@ form>button {
         height: auto;
     }
 
-        /* Especificidad: 002 */
+    /* Especificidad: 002 */
+    section>img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 001 */
+    main {
+        min-width: 0;
+    }
+
+    /* Especificidad: 001 */
+    pre {
+        overflow-x: auto;
+    }
+
+    /* Especificidad: 001 */
+    textarea {
+        width: 100%;
+    }
+
+    /* Especificidad: 002 */
     main>div {
         width: 100%; /*ADV: redefinición de la propiedad con valor original 40em */
     }

@@ -3,7 +3,6 @@ class Etapa {
         this.xml = null;
         document.querySelector("input[type='file']").addEventListener("change", this.cargarArchivo.bind(this));
     }
-
     cargarArchivo(event) {
         const archivo = event.target.files[0];
         const lector = new FileReader();
@@ -13,16 +12,13 @@ class Etapa {
         };
         lector.readAsText(archivo);
     }
-
     procesarXML() {
         this.datos = $($.parseXML(this.xml));
-
         this.actualizarTitulo();
         this.generarInformacionGeneral();
         this.generarClasificaciones();
         this.generarMultimedia();
         this.generarAltimetria();
-
         const cargadorKML = new CargadorKML();
         cargadorKML.leerArchivoKML();
 
@@ -38,22 +34,19 @@ class Etapa {
         const salida = this.datos.find("salida lugar").text();
         const meta = this.datos.find("meta lugar").text();
         const fecha = this.datos.find("fecha").text().split("-").reverse().join("/");
-
         $("main > h2").text("Etapa " + numero + ": " + salida + " a " + meta + " (" + fecha + ")");
     }
 
     generarInformacionGeneral() {
         const seccion = $("<section>");
         seccion.append($("<h3>").text("Datos"));
-
         const lista = $("<ul>");
         lista.append($("<li>").text("Longitud: " + this.datos.find("etapa > longitud").text() + " km"));
-        lista.append($("<li>").text("Desnivel acumulado: " + this.datos.find("desnivel").text() + " m"));
+        lista.append($("<li>").text("Desnivel positivo acumulado: " + this.datos.find("desnivel").text() + " m"));
         lista.append($("<li>").text("Tiempo del ganador: " + this.formatearTiempo(this.datos.find("etapa > tiempo").text())));
         lista.append($("<li>").text("Coordenadas de la salida: " + this.coordenadas(this.datos.find("salida"))));
         lista.append($("<li>").text("Coordenadas de la meta: " + this.coordenadas(this.datos.find("meta"))));
         seccion.append(lista);
-
         seccion.append($("<h4>").text("Referencias"));
         const referencias = $("<ul>");
         this.datos.find("referencia").each((i, referencia) => {
@@ -63,6 +56,7 @@ class Etapa {
                 .text($(referencia).text())));
         });
         seccion.append(referencias);
+
 
         $("main").append(seccion);
     }
@@ -75,13 +69,10 @@ class Etapa {
     generarClasificaciones() {
         const seccion = $("<section>");
         seccion.append($("<h3>").text("Clasificaciones"));
-
         seccion.append($("<h4>").text("Clasificación de la etapa"));
         seccion.append(this.listaClasificacion(this.datos.find("clasificacionEtapa corredor")));
-
         seccion.append($("<h4>").text("Clasificación general"));
         seccion.append(this.listaClasificacion(this.datos.find("clasificacionGeneral corredor")));
-
         seccion.append($("<h4>").text("Clasificación general por equipos"));
         seccion.append(this.listaClasificacion(this.datos.find("equipoClasificado")));
 
@@ -95,6 +86,8 @@ class Etapa {
             if ($(clasificado).find("nombre").length > 0) {
                 texto = $(clasificado).find("nombre").text() + " (" + texto + ")";
             }
+
+
             if ($(clasificado).find("tiempo").length > 0) {
                 texto = texto + " - " + this.formatearTiempo($(clasificado).find("tiempo").text());
             } else {
@@ -108,7 +101,6 @@ class Etapa {
     generarMultimedia() {
         const seccion = $("<section>");
         seccion.append($("<h3>").text("Multimedia"));
-
         this.datos.find("fotografia").each((i, foto) => {
             seccion.append($("<img>")
                 .attr("src", $(foto).attr("archivo"))
@@ -133,10 +125,9 @@ class Etapa {
 
         $("main").append(seccion);
     }
-
     generarAltimetria() {
         const seccion = $("<section>");
-        seccion.append($("<h3>").text("Altimetría"));
+        seccion.append($("<h3>").text("Altimetria"));
         seccion.append($("<img>")
             .attr("src", "xml/altimetria.svg")
             .attr("alt", "Gráfico de la altimetría de la etapa 9"));
@@ -150,6 +141,8 @@ class Etapa {
 }
 
 class CargadorKML {
+
+
     constructor() {
         this.ruta_kml = "xml/etapa.kml";
         this.xml = null;
@@ -176,21 +169,17 @@ class CargadorKML {
         const salida = documento.querySelector("Point coordinates").textContent.trim().split(",");
         this.salida = [Number(salida[1]), Number(salida[0])];
     }
-
     insertarCapaKML() {
         $("main").append($("<h3>").text("Mapa dinámico"));
         const contenedor = $("<div>");
         $("main").append(contenedor);
-
         const mapa = L.map(contenedor[0]).setView(this.salida, 9);
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
             maxZoom: 19,
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
         }).addTo(mapa);
-
         L.marker(this.salida).addTo(mapa).bindPopup("Salida: La Vila Joiosa/Villajoyosa");
         L.polyline(this.puntos_kml, { color: "#5A2328", weight: 4 }).addTo(mapa);
     }
 }
-
 const etapa = new Etapa();

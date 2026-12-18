@@ -102,26 +102,8 @@ def leerPuntos(raiz, ns):
             nombre = None
         puntos.append((distancia, altitud, nombre))
 
-    meta = raiz.find(ns + 'meta')
-    longitudEtapa = float(raiz.find(ns + 'longitud').text)
-    altitud = int(meta.find(ns + 'coordenadas/' + ns + 'altitud').text)
-    puntos.append((longitudEtapa, altitud, 'Meta'))
-
-    puntos.sort(key=lambda punto: punto[0])
-
-    # Puntos en el mismo km (un puerto en la meta) se juntan para que no se monten las etiquetas
-    resultado = []
-    for distancia, altitud, nombre in puntos:
-        if len(resultado) > 0 and resultado[-1][0] == distancia:
-            nombreAnterior = resultado[-1][2]
-            if nombreAnterior != None and nombre != None:
-                nombre = nombreAnterior + ' - ' + nombre
-            elif nombreAnterior != None:
-                nombre = nombreAnterior
-            resultado[-1] = (distancia, altitud, nombre)
-        else:
-            resultado.append((distancia, altitud, nombre))
-    return resultado
+    puntos.sort()
+    return puntos
 
 
 def main():

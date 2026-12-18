@@ -11,16 +11,12 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 <html lang="es">
 
 <head>
-    <!-- Datos que describen el documento -->
     <meta charset="UTF-8" />
     <title>LaVuelta2026: Administración</title>
-
-    <meta name="author" content="Darío Morales Riega" />
+    <meta  name="author" content="Darío Morales Riega" />
     <meta name="description" content="Administración de la base de datos del proyecto LaVuelta2026" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!--Enlace a las hojas de estilo-->
+    <!--css-->
     <link rel="stylesheet" type="text/css" href="../estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="../estilo/layout.css" />
     <link rel="icon" href="../multimedia/favicon.ico" />
@@ -30,7 +26,6 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 </head>
 
 <body>
-    <!-- contenido de admin.php  -->
     <header>
         <h1><a href="../index.html">LaVuelta2026</a></h1>
         <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
@@ -45,8 +40,8 @@ $contenidoMain = $controlador->obtenerContenidoMain();
             <a href="../ayuda.html" title="Ayuda sobre el uso del proyecto LaVuelta2026">Ayuda</a>
         </nav>
     </header>
-    <!-- Herramientas -->
-    <div>
+    <!--Herramientas-->
+ <div>
         <search aria-label="Buscador">
             <label for="busqueda"><img src="../multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
             <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
