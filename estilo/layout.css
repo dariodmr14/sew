@@ -242,6 +242,11 @@ form>button {
     }
 
     /* Especificidad: 002 */
+    li>a {
+        overflow-wrap: break-word;
+    }
+
+    /* Especificidad: 002 */
     main>div {
         width: 100%; /*ADV: redefinición de la propiedad con valor original 40em */
     }
